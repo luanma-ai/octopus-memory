@@ -1,0 +1,19 @@
+# ClawHub skill metadata cache
+.clawhub/
+
+# Tool caches
+**/.claw/
+**/.pio/
+**/.sego/
+**/.vscode/
+
+# Logs
+*.log
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+**/*.bak
+**/*.tmp
